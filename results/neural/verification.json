@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "stage_npz_files_checked": 50,
+  "trajectory_npz_files_checked": 10,
+  "embedding_arrays_and_files_hash_checked": 4,
+  "summary_rows_checked": 50,
+  "dataset_source_hash_checks": "passed",
+  "metrics_recomputed_from_saved_predictions": true,
+  "bank_ids_recomputed_from_shared_make_banks": true,
+  "saved_trajectories_recomputed_from_stage_predictions": true,
+  "final_neighbors_identical_across_seeds": true,
+  "script_hash_matches_environment": true
+}

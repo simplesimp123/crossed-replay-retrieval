@@ -1,0 +1,252 @@
+[
+  {
+    "seed": 0,
+    "stage": 0,
+    "fraction": 0.1,
+    "old_bank_sha256": "db4254632a138ffc20593dad260e19581cfa76b0ac38ff6f363c20606504dcd5",
+    "current_bank_sha256": "db4254632a138ffc20593dad260e19581cfa76b0ac38ff6f363c20606504dcd5",
+    "old_bank_size": 1038,
+    "current_bank_size": 1038,
+    "stage_elapsed_seconds": 0.28314269999827957
+  },
+  {
+    "seed": 0,
+    "stage": 1,
+    "fraction": 0.25,
+    "old_bank_sha256": "db4254632a138ffc20593dad260e19581cfa76b0ac38ff6f363c20606504dcd5",
+    "current_bank_sha256": "4b3be20a09acfc1aed4d3b1cd3f6806d0615b11a2d563722f96d2d204e81f4b1",
+    "old_bank_size": 1038,
+    "current_bank_size": 2535,
+    "stage_elapsed_seconds": 0.4011654999994789
+  },
+  {
+    "seed": 0,
+    "stage": 2,
+    "fraction": 0.5,
+    "old_bank_sha256": "db4254632a138ffc20593dad260e19581cfa76b0ac38ff6f363c20606504dcd5",
+    "current_bank_sha256": "d834c4d667dad857880812da2a6a2bb93eac55c4a5b4fe9829c9e2fed1726cdd",
+    "old_bank_size": 1038,
+    "current_bank_size": 5025,
+    "stage_elapsed_seconds": 0.6037963999988278
+  },
+  {
+    "seed": 0,
+    "stage": 3,
+    "fraction": 0.75,
+    "old_bank_sha256": "db4254632a138ffc20593dad260e19581cfa76b0ac38ff6f363c20606504dcd5",
+    "current_bank_sha256": "5b838e1bc973baa6a9cafa008e3f56cba9bb51e79b768458324977988eb6e92b",
+    "old_bank_size": 1038,
+    "current_bank_size": 7532,
+    "stage_elapsed_seconds": 0.7859562999983609
+  },
+  {
+    "seed": 0,
+    "stage": 4,
+    "fraction": 1.0,
+    "old_bank_sha256": "db4254632a138ffc20593dad260e19581cfa76b0ac38ff6f363c20606504dcd5",
+    "current_bank_sha256": "0dc7eaac722b6c9f9834538b1c9a8f80278e8ed4e901c948fd426723f530766e",
+    "old_bank_size": 1038,
+    "current_bank_size": 10003,
+    "stage_elapsed_seconds": 0.9775469999985944
+  },
+  {
+    "seed": 1,
+    "stage": 0,
+    "fraction": 0.1,
+    "old_bank_sha256": "0b5ca2d173c772e86cfca381125736472e2943937dcdc169973fa41ff4e50b4d",
+    "current_bank_sha256": "0b5ca2d173c772e86cfca381125736472e2943937dcdc169973fa41ff4e50b4d",
+    "old_bank_size": 1038,
+    "current_bank_size": 1038,
+    "stage_elapsed_seconds": 0.28282750000289525
+  },
+  {
+    "seed": 1,
+    "stage": 1,
+    "fraction": 0.25,
+    "old_bank_sha256": "0b5ca2d173c772e86cfca381125736472e2943937dcdc169973fa41ff4e50b4d",
+    "current_bank_sha256": "691949a08c2adb1c0fb9347efc1a5bfdfba733a473024c3597260012903a15e2",
+    "old_bank_size": 1038,
+    "current_bank_size": 2535,
+    "stage_elapsed_seconds": 0.40955939999912516
+  },
+  {
+    "seed": 1,
+    "stage": 2,
+    "fraction": 0.5,
+    "old_bank_sha256": "0b5ca2d173c772e86cfca381125736472e2943937dcdc169973fa41ff4e50b4d",
+    "current_bank_sha256": "c48638e1997c2448c3a0123d179c1f12ef3252908fa553c13795e8cca3b975f3",
+    "old_bank_size": 1038,
+    "current_bank_size": 5025,
+    "stage_elapsed_seconds": 0.5847485000012966
+  },
+  {
+    "seed": 1,
+    "stage": 3,
+    "fraction": 0.75,
+    "old_bank_sha256": "0b5ca2d173c772e86cfca381125736472e2943937dcdc169973fa41ff4e50b4d",
+    "current_bank_sha256": "cede4c674e2bcdde2ff326a2d549fbaec079f57d9f4c3103e14ef53217e03056",
+    "old_bank_size": 1038,
+    "current_bank_size": 7532,
+    "stage_elapsed_seconds": 0.7765682999997807
+  },
+  {
+    "seed": 1,
+    "stage": 4,
+    "fraction": 1.0,
+    "old_bank_sha256": "0b5ca2d173c772e86cfca381125736472e2943937dcdc169973fa41ff4e50b4d",
+    "current_bank_sha256": "0dc7eaac722b6c9f9834538b1c9a8f80278e8ed4e901c948fd426723f530766e",
+    "old_bank_size": 1038,
+    "current_bank_size": 10003,
+    "stage_elapsed_seconds": 0.9814974000000802
+  },
+  {
+    "seed": 2,
+    "stage": 0,
+    "fraction": 0.1,
+    "old_bank_sha256": "27ed13d111ddeb2b131e28120a6e7da5549893ff585bf4d97c9e63bc040a9656",
+    "current_bank_sha256": "27ed13d111ddeb2b131e28120a6e7da5549893ff585bf4d97c9e63bc040a9656",
+    "old_bank_size": 1038,
+    "current_bank_size": 1038,
+    "stage_elapsed_seconds": 0.27192400000058115
+  },
+  {
+    "seed": 2,
+    "stage": 1,
+    "fraction": 0.25,
+    "old_bank_sha256": "27ed13d111ddeb2b131e28120a6e7da5549893ff585bf4d97c9e63bc040a9656",
+    "current_bank_sha256": "1b436741525ed82c8e9062754e47d377828e9ed4c26bdea6f730e0bcdae44c88",
+    "old_bank_size": 1038,
+    "current_bank_size": 2535,
+    "stage_elapsed_seconds": 0.38559040000109235
+  },
+  {
+    "seed": 2,
+    "stage": 2,
+    "fraction": 0.5,
+    "old_bank_sha256": "27ed13d111ddeb2b131e28120a6e7da5549893ff585bf4d97c9e63bc040a9656",
+    "current_bank_sha256": "c92556d3e5e5386127954138f465aa91c92c3dc95dd9bafa448258c3ceb8abc2",
+    "old_bank_size": 1038,
+    "current_bank_size": 5025,
+    "stage_elapsed_seconds": 0.582924099999218
+  },
+  {
+    "seed": 2,
+    "stage": 3,
+    "fraction": 0.75,
+    "old_bank_sha256": "27ed13d111ddeb2b131e28120a6e7da5549893ff585bf4d97c9e63bc040a9656",
+    "current_bank_sha256": "b191c0ff13764689969e3bdfc71d3c0e71d89600d46ab1320006ee25aaf4ce87",
+    "old_bank_size": 1038,
+    "current_bank_size": 7532,
+    "stage_elapsed_seconds": 0.7682853000005707
+  },
+  {
+    "seed": 2,
+    "stage": 4,
+    "fraction": 1.0,
+    "old_bank_sha256": "27ed13d111ddeb2b131e28120a6e7da5549893ff585bf4d97c9e63bc040a9656",
+    "current_bank_sha256": "0dc7eaac722b6c9f9834538b1c9a8f80278e8ed4e901c948fd426723f530766e",
+    "old_bank_size": 1038,
+    "current_bank_size": 10003,
+    "stage_elapsed_seconds": 0.9824225000011211
+  },
+  {
+    "seed": 3,
+    "stage": 0,
+    "fraction": 0.1,
+    "old_bank_sha256": "6d81febf373d2c7caeb28ae821260118c8eea3aa21d62bed80bec9c1bd968814",
+    "current_bank_sha256": "6d81febf373d2c7caeb28ae821260118c8eea3aa21d62bed80bec9c1bd968814",
+    "old_bank_size": 1038,
+    "current_bank_size": 1038,
+    "stage_elapsed_seconds": 0.28255369999897084
+  },
+  {
+    "seed": 3,
+    "stage": 1,
+    "fraction": 0.25,
+    "old_bank_sha256": "6d81febf373d2c7caeb28ae821260118c8eea3aa21d62bed80bec9c1bd968814",
+    "current_bank_sha256": "4919b65858bd042b85acbf2d1be9b9e4bf280f7b044710db1ee097085ad54f3f",
+    "old_bank_size": 1038,
+    "current_bank_size": 2535,
+    "stage_elapsed_seconds": 0.4039620000003197
+  },
+  {
+    "seed": 3,
+    "stage": 2,
+    "fraction": 0.5,
+    "old_bank_sha256": "6d81febf373d2c7caeb28ae821260118c8eea3aa21d62bed80bec9c1bd968814",
+    "current_bank_sha256": "b3830a0786bc537f849cc6a18d32af9b85545399aaa6de72b75ca05f5f514e37",
+    "old_bank_size": 1038,
+    "current_bank_size": 5025,
+    "stage_elapsed_seconds": 0.5797251000003598
+  },
+  {
+    "seed": 3,
+    "stage": 3,
+    "fraction": 0.75,
+    "old_bank_sha256": "6d81febf373d2c7caeb28ae821260118c8eea3aa21d62bed80bec9c1bd968814",
+    "current_bank_sha256": "02cdb76129f268087ea59d6820b446b5ac7cd6102498c091a9e5d9edaea742b5",
+    "old_bank_size": 1038,
+    "current_bank_size": 7532,
+    "stage_elapsed_seconds": 0.7724688999987848
+  },
+  {
+    "seed": 3,
+    "stage": 4,
+    "fraction": 1.0,
+    "old_bank_sha256": "6d81febf373d2c7caeb28ae821260118c8eea3aa21d62bed80bec9c1bd968814",
+    "current_bank_sha256": "0dc7eaac722b6c9f9834538b1c9a8f80278e8ed4e901c948fd426723f530766e",
+    "old_bank_size": 1038,
+    "current_bank_size": 10003,
+    "stage_elapsed_seconds": 0.9572674000010011
+  },
+  {
+    "seed": 4,
+    "stage": 0,
+    "fraction": 0.1,
+    "old_bank_sha256": "6210f8e5297581ea177ab2ce6b04ddb6e9ef0d1f154083d6b70c83253148a424",
+    "current_bank_sha256": "6210f8e5297581ea177ab2ce6b04ddb6e9ef0d1f154083d6b70c83253148a424",
+    "old_bank_size": 1038,
+    "current_bank_size": 1038,
+    "stage_elapsed_seconds": 0.2792526999983238
+  },
+  {
+    "seed": 4,
+    "stage": 1,
+    "fraction": 0.25,
+    "old_bank_sha256": "6210f8e5297581ea177ab2ce6b04ddb6e9ef0d1f154083d6b70c83253148a424",
+    "current_bank_sha256": "c0fbcb33b05afdaa25f91b0cc15c943747220114d611d06472b25e7c75b41bc5",
+    "old_bank_size": 1038,
+    "current_bank_size": 2535,
+    "stage_elapsed_seconds": 0.3975955999994767
+  },
+  {
+    "seed": 4,
+    "stage": 2,
+    "fraction": 0.5,
+    "old_bank_sha256": "6210f8e5297581ea177ab2ce6b04ddb6e9ef0d1f154083d6b70c83253148a424",
+    "current_bank_sha256": "f5404550170292876d1405f41121f6e7e1e47fa25c532a3917ce778e3d1ed320",
+    "old_bank_size": 1038,
+    "current_bank_size": 5025,
+    "stage_elapsed_seconds": 0.5866311000027054
+  },
+  {
+    "seed": 4,
+    "stage": 3,
+    "fraction": 0.75,
+    "old_bank_sha256": "6210f8e5297581ea177ab2ce6b04ddb6e9ef0d1f154083d6b70c83253148a424",
+    "current_bank_sha256": "e5fcb7814636bc22790c759c8c17938bda22ad89d3ee00271f25df1e8ebba518",
+    "old_bank_size": 1038,
+    "current_bank_size": 7532,
+    "stage_elapsed_seconds": 0.7983514000006835
+  },
+  {
+    "seed": 4,
+    "stage": 4,
+    "fraction": 1.0,
+    "old_bank_sha256": "6210f8e5297581ea177ab2ce6b04ddb6e9ef0d1f154083d6b70c83253148a424",
+    "current_bank_sha256": "0dc7eaac722b6c9f9834538b1c9a8f80278e8ed4e901c948fd426723f530766e",
+    "old_bank_size": 1038,
+    "current_bank_size": 10003,
+    "stage_elapsed_seconds": 0.9860809000019799
+  }
+]

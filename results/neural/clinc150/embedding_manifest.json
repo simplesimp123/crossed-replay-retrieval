@@ -1,0 +1,32 @@
+{
+  "dataset": "clinc150",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "train_shape": [
+    15000,
+    384
+  ],
+  "test_shape": [
+    4500,
+    384
+  ],
+  "dtype": "float32",
+  "train_array_sha256": "76bebe1b9620c724cf91d667862e4e21dd67137504f1fe5130d152d894571267",
+  "test_array_sha256": "3babf83a2501cc8d777225d134218ab98df00c087edba4837b95831bede265e3",
+  "train_npy_sha256": "381db9b26963dcf61f561a9e756bc24ae03c8838901501e5a6d52e67b07bb2bb",
+  "test_npy_sha256": "16c3cdbe33b249a6d76b31efb57b03c56e9a2bc7f0b7dee3c008e1fed13c97ea",
+  "full_similarity_sha256": "301652b10b85d3c9bcad6b55d42211022578c82d807abb7f3060e1805b86f0b5",
+  "immutability_checks_passed": true,
+  "stable_replay_checks_passed": true,
+  "all_seed_final_neighbors_identical": true,
+  "sources": [
+    {
+      "file": "data\\clinc150\\data_full.json",
+      "source_url": "https://raw.githubusercontent.com/clinc/oos-eval/master/data/data_full.json",
+      "sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0"
+    }
+  ],
+  "embedding_seconds": 2.7239280000030703,
+  "scoring_seconds": 0.1398745999977109,
+  "total_seconds": 10.691668500003289
+}

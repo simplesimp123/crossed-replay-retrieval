@@ -1,0 +1,9 @@
+{
+  "execution_mode": "two sequential offline invocations, one per dataset; aggregate CSVs merged from verified per-dataset CSVs",
+  "invocation_seconds": {
+    "clinc150": 12.049101199998404,
+    "banking77": 8.997964700000011
+  },
+  "total_elapsed_seconds": 21.047065899998415,
+  "all_checks_passed": true
+}

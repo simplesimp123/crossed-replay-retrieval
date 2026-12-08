@@ -1,0 +1,29 @@
+{
+  "python": "3.11.2 (tags/v3.11.2:878ead1, Feb  7 2023, 16:38:35) [MSC v.1934 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "numpy": "2.3.5",
+  "scipy": "1.16.2",
+  "scikit_learn": "1.7.2",
+  "script_sha256": "f608b9f7fda941443692df512b7c79271ca00c0b8afe260352e86c81175b924f",
+  "protocol": "fixed labels, nested stratified training bank growth; no test fitting or selection",
+  "vectorizer": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "lowercase": true,
+    "norm": "l2",
+    "max_features": 30000,
+    "min_df": 1,
+    "dtype": "float32"
+  },
+  "states": {
+    "00": "initial scorer, initial bank",
+    "01": "initial scorer, growing bank",
+    "10": "refitted scorer, initial bank",
+    "11": "refitted scorer, growing bank"
+  },
+  "seed_unit": "stratified bank sample/order; same fixed test examples across all seeds and states",
+  "tie_policy": "smallest original training row id among exact cosine ties"
+}

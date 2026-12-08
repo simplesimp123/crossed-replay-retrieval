@@ -1,0 +1,13 @@
+# Recorded Python 3.11.2 environment used for the completed runs.
+# The extra index supplies the exact CUDA-enabled PyTorch build below.
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+numpy==2.3.5
+scipy==1.16.2
+scikit-learn==1.7.2
+matplotlib==3.10.5
+torch==2.6.0+cu126
+transformers==5.8.0
+huggingface-hub==1.14.0
+Pillow==12.2.0
+pypdf==6.13.2

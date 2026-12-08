@@ -1,0 +1,37 @@
+{
+  "dataset": "banking77",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "train_shape": [
+    10003,
+    384
+  ],
+  "test_shape": [
+    3080,
+    384
+  ],
+  "dtype": "float32",
+  "train_array_sha256": "febc6c12d18a842adfb331fe5baaf4eac57d72d4068459e4bf06028f5de88088",
+  "test_array_sha256": "c04115645cdbcec0e246867212c2bd3670222751643606588e1f0f659a01d281",
+  "train_npy_sha256": "d97951ecf9d5173f003b708e5eb0f9d16f5289e4ca152f804eae662ec0009da4",
+  "test_npy_sha256": "cc344639bc66345a8f33c274bb612ce9ee5d39970de5761dc191d08aff673876",
+  "full_similarity_sha256": "7f3dd73b23693e0f76dc001a888753b5ff93445aa4b1bb4e5bcea018716295a4",
+  "immutability_checks_passed": true,
+  "stable_replay_checks_passed": true,
+  "all_seed_final_neighbors_identical": true,
+  "sources": [
+    {
+      "file": "data\\banking77\\train.csv",
+      "source_url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/master/banking_data/train.csv",
+      "sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b"
+    },
+    {
+      "file": "data\\banking77\\test.csv",
+      "source_url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/master/banking_data/test.csv",
+      "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d"
+    }
+  ],
+  "embedding_seconds": 3.4568424000026425,
+  "scoring_seconds": 0.059094700001878664,
+  "total_seconds": 7.698130500000843
+}

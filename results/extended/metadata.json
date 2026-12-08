@@ -1,0 +1,562 @@
+{
+  "analysis_script": "analyze_extensions.py",
+  "analysis_script_sha256": "b16809162fe6843059f1265daa719f0ed97eaead7f797f0293e17906e10827fe",
+  "python": "3.11.2 (tags/v3.11.2:878ead1, Feb  7 2023, 16:38:35) [MSC v.1934 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "sources": [
+    {
+      "file": "results/clinc150/seed0_stage0_predictions.npz",
+      "sha256": "51c49af7f937e75d3d76fa292f25c159bcae43a3bf2d597976a38ff806fe19ea"
+    },
+    {
+      "file": "results/neural/clinc150/seed0_stage0_predictions.npz",
+      "sha256": "0a93b19dbcbc1988d5f00ea95b67d28d0da1ff868070b04f9839513dedebad9f"
+    },
+    {
+      "file": "results/clinc150/seed0_stage1_predictions.npz",
+      "sha256": "b89800cc038566cac0f914c775ff8299e0969147d911f9f4c97cb3bb6a1beab1"
+    },
+    {
+      "file": "results/neural/clinc150/seed0_stage1_predictions.npz",
+      "sha256": "3ec420018d017dd74ff684c04a737033d55d7c21f5b4e0537db61cb21e5fcb8d"
+    },
+    {
+      "file": "results/clinc150/seed0_stage2_predictions.npz",
+      "sha256": "5d74d2e763536c9de88d6980c8ef98a81df44bfa7b42031e33f37265f153ca5a"
+    },
+    {
+      "file": "results/neural/clinc150/seed0_stage2_predictions.npz",
+      "sha256": "7df0be0784fed5d113ea5b873995a1a64889a2ce025475469b987b4e00a6ad52"
+    },
+    {
+      "file": "results/clinc150/seed0_stage3_predictions.npz",
+      "sha256": "06c9908c5d91c47a67f17d6d40f6ee7ef2395824de4b855de628014112179c01"
+    },
+    {
+      "file": "results/neural/clinc150/seed0_stage3_predictions.npz",
+      "sha256": "ee6bff2e61eb0fb1b929e62927c925741da30f3a716d156ae92260ac2a9dc557"
+    },
+    {
+      "file": "results/clinc150/seed0_stage4_predictions.npz",
+      "sha256": "489b79039ade259284ac138edc268bec20dd880661a4ef460aafd662bdc487ac"
+    },
+    {
+      "file": "results/neural/clinc150/seed0_stage4_predictions.npz",
+      "sha256": "34a3ca0dd72aee991801b969ad4080cede930cdf2f620ef577a2918b48e52142"
+    },
+    {
+      "file": "results/clinc150/seed1_stage0_predictions.npz",
+      "sha256": "d6e890ff95df92c2d4c390a361afb590234dfb7ae75b85722a9628fb9f345bd8"
+    },
+    {
+      "file": "results/neural/clinc150/seed1_stage0_predictions.npz",
+      "sha256": "6b12eb1df4cdaec01fb64e4c889f5e13cdb201492ca899f05d053f5c798ac2e0"
+    },
+    {
+      "file": "results/clinc150/seed1_stage1_predictions.npz",
+      "sha256": "881a036b661738dd6fc294e03704618e1683124905e730a96cb915751b68531c"
+    },
+    {
+      "file": "results/neural/clinc150/seed1_stage1_predictions.npz",
+      "sha256": "9563000da420a4f3ab2036f9033ba9cad5cda62520ecdec45e88b1a1c05b8c67"
+    },
+    {
+      "file": "results/clinc150/seed1_stage2_predictions.npz",
+      "sha256": "6ec165e769440fd4130b336ec956004c7a5bf54795980221c1885e7001a7e912"
+    },
+    {
+      "file": "results/neural/clinc150/seed1_stage2_predictions.npz",
+      "sha256": "cf4bf9d994831f85fb662514d2bc8af2e928997a8723765d44db75379a17297e"
+    },
+    {
+      "file": "results/clinc150/seed1_stage3_predictions.npz",
+      "sha256": "c962ba5c4d68985a5266a842e4b3ce44d24be3bb394c3aa72ade79475270826f"
+    },
+    {
+      "file": "results/neural/clinc150/seed1_stage3_predictions.npz",
+      "sha256": "e4fea70b2c2c83ba47146cc24e5b8ced6a99e1592ce861c4e0522071b830ab14"
+    },
+    {
+      "file": "results/clinc150/seed1_stage4_predictions.npz",
+      "sha256": "f887a49dc7bd61fb9fd8d2d66dfd0318c10d76aea024cb989fea0e4b57dbcb1b"
+    },
+    {
+      "file": "results/neural/clinc150/seed1_stage4_predictions.npz",
+      "sha256": "082b84b39de44a9c5b64183f1d6e25d1b8c88fffd43a636929645a3904227d1c"
+    },
+    {
+      "file": "results/clinc150/seed2_stage0_predictions.npz",
+      "sha256": "fd6fac1d40b1034758aead8447edd210863bf806fa1932fe9d552eb8abfe5f95"
+    },
+    {
+      "file": "results/neural/clinc150/seed2_stage0_predictions.npz",
+      "sha256": "4c7a2dfc552f6715b17a96c3e28c648637064d47ca694fcac117190587acc969"
+    },
+    {
+      "file": "results/clinc150/seed2_stage1_predictions.npz",
+      "sha256": "de714f0ecbc0a3a88fee9d63b4e5533365f37a04138c204438d0ea9b7dab2d77"
+    },
+    {
+      "file": "results/neural/clinc150/seed2_stage1_predictions.npz",
+      "sha256": "d9c19f29fa0f50bc7c05a38c777448712ebc92ad404bb888a9d0a542c278c884"
+    },
+    {
+      "file": "results/clinc150/seed2_stage2_predictions.npz",
+      "sha256": "bbb769caf7d1c24f57ad1e954ced0b01cad7e8380d69bbe869ba131dc1a83834"
+    },
+    {
+      "file": "results/neural/clinc150/seed2_stage2_predictions.npz",
+      "sha256": "2544ea60eb1995fb3ad2d383fefb8a6995e34ceaf99628cbdff60a5d494cc885"
+    },
+    {
+      "file": "results/clinc150/seed2_stage3_predictions.npz",
+      "sha256": "1bb5fbadb7aa41cf0e2fec801c4afd260c33676b6a0b85173a0fbf29d4848f15"
+    },
+    {
+      "file": "results/neural/clinc150/seed2_stage3_predictions.npz",
+      "sha256": "29a715a944923c63cceaa62fb3dbc2214031eea55e8205f70e2457ded5efbd9f"
+    },
+    {
+      "file": "results/clinc150/seed2_stage4_predictions.npz",
+      "sha256": "690c9a5aa5603e20ffc0f676800f968207e8e152f8837e74088a45042b53f47d"
+    },
+    {
+      "file": "results/neural/clinc150/seed2_stage4_predictions.npz",
+      "sha256": "5a5b497adf554a8892cf74e3b6072e8ae66aaeba535f63ec1ebdb44cb7ff02c3"
+    },
+    {
+      "file": "results/clinc150/seed3_stage0_predictions.npz",
+      "sha256": "d603ed4ca5e4951b27080b974d4efa7010bb3d0e34858987ae206b89051604d8"
+    },
+    {
+      "file": "results/neural/clinc150/seed3_stage0_predictions.npz",
+      "sha256": "4d6df596d4973b4b144c23cd83f4f8eef14a94a700d3b6e841a206871647075e"
+    },
+    {
+      "file": "results/clinc150/seed3_stage1_predictions.npz",
+      "sha256": "fbd71c114a1164a45c0ef0bc7df49c63b8bade47d57aed3249f587930d470cfc"
+    },
+    {
+      "file": "results/neural/clinc150/seed3_stage1_predictions.npz",
+      "sha256": "5edf55c2c0641209391bf1f5756f8f2496afb4860f17619d073cd15d009bdbfa"
+    },
+    {
+      "file": "results/clinc150/seed3_stage2_predictions.npz",
+      "sha256": "bc5ab8d0488d2b47974d1a75987a942fa1cc7469e16575b2505436a01830c0c4"
+    },
+    {
+      "file": "results/neural/clinc150/seed3_stage2_predictions.npz",
+      "sha256": "5f943a7614b50f21faf1fcb7a3641373ee82f4428572b12a4195d4b616056c1b"
+    },
+    {
+      "file": "results/clinc150/seed3_stage3_predictions.npz",
+      "sha256": "4ce859977d151813e54a9cdba79186d9bd11c5dbd9cc4b7b0d33d8b62305ef7a"
+    },
+    {
+      "file": "results/neural/clinc150/seed3_stage3_predictions.npz",
+      "sha256": "16b2dff68267c72161535e986f0b2f5bd1c610f8d794ab9f3bc26ebc3c5f2e39"
+    },
+    {
+      "file": "results/clinc150/seed3_stage4_predictions.npz",
+      "sha256": "56e2ad06b79d900066007d061324801596122b728a57e3987284aee8b4eba69a"
+    },
+    {
+      "file": "results/neural/clinc150/seed3_stage4_predictions.npz",
+      "sha256": "798ef67e54e138ee9a8c1f5810020262c6991c4fa3fc478e4fe544ffd7954a48"
+    },
+    {
+      "file": "results/clinc150/seed4_stage0_predictions.npz",
+      "sha256": "2fd7ed12758117b35cf1d4eced1cc556898ddc281aeb02fa918163ff0bc45d83"
+    },
+    {
+      "file": "results/neural/clinc150/seed4_stage0_predictions.npz",
+      "sha256": "d48847dda86b98d985bdb9b4c16945852afdde0277ce91b042515aac1d291d53"
+    },
+    {
+      "file": "results/clinc150/seed4_stage1_predictions.npz",
+      "sha256": "a24d90128e0103c162c073cb01a392994d586e653481e6a4350ce130a47553e9"
+    },
+    {
+      "file": "results/neural/clinc150/seed4_stage1_predictions.npz",
+      "sha256": "48e9a18735f8b9d2dd2999ca7584c0943bb19adfc30a8f64dc8ff54b18402a31"
+    },
+    {
+      "file": "results/clinc150/seed4_stage2_predictions.npz",
+      "sha256": "fa429cffdff075ed5c21e9362eaf1b30fd04e16888181f61e6576b107ce00d8c"
+    },
+    {
+      "file": "results/neural/clinc150/seed4_stage2_predictions.npz",
+      "sha256": "d90697ddb7974a641b9e7dd6b0b05c753f8b0e3e930f062cca44bed7d59171cc"
+    },
+    {
+      "file": "results/clinc150/seed4_stage3_predictions.npz",
+      "sha256": "1bf77077222cd5f1d65ff8280b54c8bc571b409eb848583fc64db7a52f20d0ab"
+    },
+    {
+      "file": "results/neural/clinc150/seed4_stage3_predictions.npz",
+      "sha256": "68c3acd5a3c6f8bfdecc9d756b47cb2dad7c150e315b1a9efa3e873b76a70fcf"
+    },
+    {
+      "file": "results/clinc150/seed4_stage4_predictions.npz",
+      "sha256": "9c1016d7efd7b89521037214014ef83c68c61becc931d5735fd07ee6ea3a7ccb"
+    },
+    {
+      "file": "results/neural/clinc150/seed4_stage4_predictions.npz",
+      "sha256": "3caa9b74d868e35dd67f42d1c040b77a6d472f17af71fdc31de9b7cf95efe229"
+    },
+    {
+      "file": "results/banking77/seed0_stage0_predictions.npz",
+      "sha256": "0e720f7afa7987beca6f5d66c62cff2b54b2296cc3f6dcf78ef0817979d12335"
+    },
+    {
+      "file": "results/neural/banking77/seed0_stage0_predictions.npz",
+      "sha256": "3411c89748a97eecbec318b757c074844d430a4672cbf6bcd31293efb3d7ccca"
+    },
+    {
+      "file": "results/banking77/seed0_stage1_predictions.npz",
+      "sha256": "2f34a6d4c9aaec16bef3bf04f753d647ba99ebed822175e5aab5854f289fb295"
+    },
+    {
+      "file": "results/neural/banking77/seed0_stage1_predictions.npz",
+      "sha256": "283eb6551fa0b4575e3926b11e029db42044f519f0c9fd55ce7bacae36beeeb4"
+    },
+    {
+      "file": "results/banking77/seed0_stage2_predictions.npz",
+      "sha256": "97caeb27555ba6bd96bfa6b18c8f12ff15d1a683e8622d6481ff663e05cd71cb"
+    },
+    {
+      "file": "results/neural/banking77/seed0_stage2_predictions.npz",
+      "sha256": "7affdbc5808497af058e944720705637911996d1d5c8f9f92eaeaaefbb2421b9"
+    },
+    {
+      "file": "results/banking77/seed0_stage3_predictions.npz",
+      "sha256": "a85b1682d9a411b965bd4e041f1622f5453b62e1d4527dbc2df4bdcb3478ec78"
+    },
+    {
+      "file": "results/neural/banking77/seed0_stage3_predictions.npz",
+      "sha256": "dec10215e38e604f6f259da209dfe34671037cb73c8f6b8f58570c908dc3c8e7"
+    },
+    {
+      "file": "results/banking77/seed0_stage4_predictions.npz",
+      "sha256": "771e39b9020aaad0d33f17900fe29b32b1623bffd721f41c9ee2d1bdb1c1ab54"
+    },
+    {
+      "file": "results/neural/banking77/seed0_stage4_predictions.npz",
+      "sha256": "dd2a1b11b885fb9dcb2084fc16fe874b7490795982f3b4bca9b2cd77328ca240"
+    },
+    {
+      "file": "results/banking77/seed1_stage0_predictions.npz",
+      "sha256": "389472c6d5dcc2a10c2a6b7bd6841bb421511f03985995dfcde70629cf834fa7"
+    },
+    {
+      "file": "results/neural/banking77/seed1_stage0_predictions.npz",
+      "sha256": "6f0c67236c29f265a9183f6a3ba7a0727d79dd8f5e34316eef53cc85837c8b37"
+    },
+    {
+      "file": "results/banking77/seed1_stage1_predictions.npz",
+      "sha256": "1af6544f7e79e8206d90ee3c5958fb6dff6bbc928054ae3665e60163c7bc000c"
+    },
+    {
+      "file": "results/neural/banking77/seed1_stage1_predictions.npz",
+      "sha256": "524f7e69919955370145eb2bbe7fb0d14765c8e52ab0886e5c8bb2453cc0a3b8"
+    },
+    {
+      "file": "results/banking77/seed1_stage2_predictions.npz",
+      "sha256": "1455e5fa3591b890b642cba0f5cdf7db5ec33e0b9a83f2978ff3e369af69e480"
+    },
+    {
+      "file": "results/neural/banking77/seed1_stage2_predictions.npz",
+      "sha256": "4cd6ac301630984bb98911db23bd714526f3c2cf55ad90d21175b2b03a4d7e7f"
+    },
+    {
+      "file": "results/banking77/seed1_stage3_predictions.npz",
+      "sha256": "a275651218479861a3dfd6a2626d3979b0a748e69ac9ddbd24961f77c1ccfc40"
+    },
+    {
+      "file": "results/neural/banking77/seed1_stage3_predictions.npz",
+      "sha256": "9022a1c54426fe216926fbaa1a4c49f4623770c94d780f1360dc4b3c563aa305"
+    },
+    {
+      "file": "results/banking77/seed1_stage4_predictions.npz",
+      "sha256": "91950121c5a8a15abcfd862a9abe365d3a408ee8b3fa8eb7b3e177056a4c766e"
+    },
+    {
+      "file": "results/neural/banking77/seed1_stage4_predictions.npz",
+      "sha256": "f22e54659f0eb17189dafe94e444d2c9b2aec98b59f5f869a8c0d52d692e2122"
+    },
+    {
+      "file": "results/banking77/seed2_stage0_predictions.npz",
+      "sha256": "733f99e1c2955963e77c55afe663fa9a5c5c301086a3b6058357f227711ca176"
+    },
+    {
+      "file": "results/neural/banking77/seed2_stage0_predictions.npz",
+      "sha256": "ea8f638e94e0e37217c4a42df742ea3290857e2b3574ada2958cb3fa60b177ab"
+    },
+    {
+      "file": "results/banking77/seed2_stage1_predictions.npz",
+      "sha256": "859961e5cdd8fbf2819ea68024ef3a8ee0df7888956d96a4fa9e7debbae94805"
+    },
+    {
+      "file": "results/neural/banking77/seed2_stage1_predictions.npz",
+      "sha256": "d7bee7495a42b7bc579bd275de281677951c2c805bda9f7a2ad2f3b503b4df9e"
+    },
+    {
+      "file": "results/banking77/seed2_stage2_predictions.npz",
+      "sha256": "d8d43d0e640a7cea28da1edb3bae0d1486ddf8f2c6b4f54544eadb12f683d69d"
+    },
+    {
+      "file": "results/neural/banking77/seed2_stage2_predictions.npz",
+      "sha256": "40ab0e532d9165a15cb95fd996a0fe0c55801457a90d2e658afe40bf64bf63f6"
+    },
+    {
+      "file": "results/banking77/seed2_stage3_predictions.npz",
+      "sha256": "6a9baf5e939a596cfcd0e48be61a1308d7150fbe21a9272ed073efca677578f2"
+    },
+    {
+      "file": "results/neural/banking77/seed2_stage3_predictions.npz",
+      "sha256": "adea724c768e5bd65a2ff8094e4ddf9b03e2ae918c22046d73f7c93cc29b6c8d"
+    },
+    {
+      "file": "results/banking77/seed2_stage4_predictions.npz",
+      "sha256": "a019292a22007cae03e1754616fbeabad8fb90aa118c76151d97594a40fbad81"
+    },
+    {
+      "file": "results/neural/banking77/seed2_stage4_predictions.npz",
+      "sha256": "0b47960a329eefd32acb8e0ba4e866905ba587f7fc550d7095da972d238a90fd"
+    },
+    {
+      "file": "results/banking77/seed3_stage0_predictions.npz",
+      "sha256": "22b68dab8a1845f6d9aa5663140e540e3866fa1fbb4a89db96f9bb0b3f5be9e0"
+    },
+    {
+      "file": "results/neural/banking77/seed3_stage0_predictions.npz",
+      "sha256": "85aaf99c62b9a2f5cebd0fe8cc6a3b3d8638302336b9daa29480620062772a55"
+    },
+    {
+      "file": "results/banking77/seed3_stage1_predictions.npz",
+      "sha256": "92b3ce60704684ce8ae012ea3ca8ebb7eafdbf409f536eb07899269f8cbb2131"
+    },
+    {
+      "file": "results/neural/banking77/seed3_stage1_predictions.npz",
+      "sha256": "32e9d7d92ffa0b5d41b4c85266006053b6a34308b16cfe5881feb78899b4f42f"
+    },
+    {
+      "file": "results/banking77/seed3_stage2_predictions.npz",
+      "sha256": "2b435f84632d3985c7a6d6501ffc285e64c2778c71dee6a8e3de424620289052"
+    },
+    {
+      "file": "results/neural/banking77/seed3_stage2_predictions.npz",
+      "sha256": "5282bc0b8b37d2990e5e38cdd0f9b070674671201e47f02f1aef09318b7e99e0"
+    },
+    {
+      "file": "results/banking77/seed3_stage3_predictions.npz",
+      "sha256": "9919e33db52f49bfae79bf6a70824c5f50068787b3d08d16ad53daab839aeec0"
+    },
+    {
+      "file": "results/neural/banking77/seed3_stage3_predictions.npz",
+      "sha256": "e897c7056b567cb90c2462055ca4e4d98d8bbb0610a29bc83d7b3d84bd5c13a5"
+    },
+    {
+      "file": "results/banking77/seed3_stage4_predictions.npz",
+      "sha256": "ae1d73c472cc2a26cc6b2f5e66f3f7d2228b39dac3aef1c646fe09f1896c6d85"
+    },
+    {
+      "file": "results/neural/banking77/seed3_stage4_predictions.npz",
+      "sha256": "50d823900e97039dcf0fe42ec83e779279eaeb8e25756f93bc9a11e9c8868f84"
+    },
+    {
+      "file": "results/banking77/seed4_stage0_predictions.npz",
+      "sha256": "fd76ffc1662bd2fc02a319ffe6897bcffa7205b0d9963851de16c6f004d4f1c5"
+    },
+    {
+      "file": "results/neural/banking77/seed4_stage0_predictions.npz",
+      "sha256": "33802f0108080c3c88ffd26aa8478bd733589c1e68a0ade29938299c15574f6c"
+    },
+    {
+      "file": "results/banking77/seed4_stage1_predictions.npz",
+      "sha256": "5476f5d62760831303d2df24c5b1109e4034045ab9ac953780067b5a26821be6"
+    },
+    {
+      "file": "results/neural/banking77/seed4_stage1_predictions.npz",
+      "sha256": "e4e4fdf4a25c99532ea98106abfefcf34b94dd2ce2c387f9ef4ecf31ae17a35d"
+    },
+    {
+      "file": "results/banking77/seed4_stage2_predictions.npz",
+      "sha256": "54f3ae06b5e71c66ef30d09c5fb0a5ef6e909e51d72d8fe3e47d18d5952f8f8b"
+    },
+    {
+      "file": "results/neural/banking77/seed4_stage2_predictions.npz",
+      "sha256": "e6c3364d968b1b9a31f9d718ce4899d05947893985a0cf02537bc8cfd020f533"
+    },
+    {
+      "file": "results/banking77/seed4_stage3_predictions.npz",
+      "sha256": "2ab718b8d4686755984dd758e5c5e0e072569e593f83c918aa598cf18be2a9c5"
+    },
+    {
+      "file": "results/neural/banking77/seed4_stage3_predictions.npz",
+      "sha256": "9d0a410daf60c5a3bd90f66461092726bdf65d390346d3da456a7abf815d81b1"
+    },
+    {
+      "file": "results/banking77/seed4_stage4_predictions.npz",
+      "sha256": "55d38dd519b674b1aca265dbf2dc3989ce6cab8ab97087512568438fc78cb0ec"
+    },
+    {
+      "file": "results/neural/banking77/seed4_stage4_predictions.npz",
+      "sha256": "4ad93a00d7d1699ebe634598e1c971e29d1f3e75ea6e352ee0fbab2af573d34c"
+    }
+  ],
+  "protocol": [
+    {
+      "dataset": "clinc150",
+      "train_size": 15000,
+      "test_size": 4500,
+      "labels": 150,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "stages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fractions": [
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "bank_sizes": [
+        1500,
+        3750,
+        7500,
+        11250,
+        15000
+      ],
+      "lexical_prediction_files": 25,
+      "neural_prediction_files": 25,
+      "lexical_state_query_stage_records": 450000,
+      "neural_query_stage_records": 112500
+    },
+    {
+      "dataset": "banking77",
+      "train_size": 10003,
+      "test_size": 3080,
+      "labels": 77,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "stages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fractions": [
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "bank_sizes": [
+        1038,
+        2535,
+        5025,
+        7532,
+        10003
+      ],
+      "lexical_prediction_files": 25,
+      "neural_prediction_files": 25,
+      "lexical_state_query_stage_records": 308000,
+      "neural_query_stage_records": 77000
+    }
+  ],
+  "prediction_npz_files_read": 100,
+  "saved_prediction_arrays_checked": 250,
+  "query_stage_prediction_records": 947500,
+  "additional_model_runs": 0,
+  "additional_vectorizer_fits": 0,
+  "additional_retrieval_searches": 0,
+  "source_of_scores": "Saved exact top-1 float32 cosine scores in prediction NPZ archives.",
+  "source_of_query_and_neighbor_text": "retrieval_audit.load_dataset; official local train/test rows.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "fractions": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "state_definitions": {
+    "lexical01": "initial TF-IDF scorer, growing bank",
+    "lexical10": "refitted TF-IDF scorer, initial bank",
+    "lexical11": "refitted TF-IDF scorer, growing bank",
+    "neural": "frozen MiniLM scorer, growing bank"
+  },
+  "denominators": {
+    "rate_all": "all official test queries",
+    "rate_initial": "queries correct at stage 0 within the same seed/state",
+    "negative_flip_rate": "all official test queries; adjacent-stage loss, never stage-0-relative",
+    "positive_flip_rate": "all official test queries; adjacent-stage gain, never stage-0-relative"
+  },
+  "trajectory_partition": {
+    "never_wrong": "correct at every stage",
+    "recovered": "initially correct, wrong at least once, final correct",
+    "final_wrong": "initially correct, final wrong (may include earlier recovery and later relapse)",
+    "ever_wrong": "recovered + final_wrong; union over five measured stages only"
+  },
+  "aggregation": "Unweighted mean and sample SD (ddof=1) across five seed-level values; no pooled rate substituted for mean conditional rate.",
+  "seed_unit": "Within-class bank sample/order; same fixed test set. SD is bank-order variability, not independent-dataset confidence.",
+  "score_attribution": "Strict higher and exact tie compare final winning score with initial winning score under a fixed scorer. Ties are exact stored float32 equality, not rounded display values.",
+  "margin_limitation": "Winner-score increase is reported, not the class margin. Top-1 archives alone do not contain best-correct/best-incorrect or top-2 competitor scores; no class-margin distribution is inferred.",
+  "illustrative_case_rule": "For each dataset at seed 0, choose the lowest original test-row index that is correct initially and wrong at the final stage, separately for lexical01 and neural. Also choose the lowest original test-row index in neural that is correct initially, wrong at one or more intermediate stages, and correct at the final stage. Include all five saved stages. These deterministic examples illustrate possible paths; they are not a representative sample or selected for a semantic theme.",
+  "checks": {
+    "prediction_arrays": 250,
+    "paired_adjacent_identities": 160,
+    "trajectory_partitions": 40,
+    "pattern_partitions": 40,
+    "factorial_identities": 50,
+    "fixed_scorer_cause_partitions": 20,
+    "retrieved_record_label_checks": 947500,
+    "bank_manifest_checks": 50
+  },
+  "all_assertions_passed": true,
+  "outputs": [
+    "adjacent_flips_aggregate.csv",
+    "adjacent_flips_seed.csv",
+    "correctness_patterns_aggregate.csv",
+    "correctness_patterns_seed.csv",
+    "illustrative_case_stages.csv",
+    "score_diagnostics_aggregate.csv",
+    "score_diagnostics_seed.csv",
+    "scorer_effects_aggregate.csv",
+    "scorer_effects_final.csv",
+    "scorer_effects_seed.csv",
+    "strict_tie_aggregate.csv",
+    "strict_tie_seed.csv",
+    "trajectory_partition_aggregate.csv",
+    "trajectory_partition_seed.csv",
+    "illustrative_cases.json",
+    "metadata.json",
+    "interpretation.md"
+  ]
+}

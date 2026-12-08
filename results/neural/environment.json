@@ -1,0 +1,92 @@
+{
+  "python": "3.11.2 (tags/v3.11.2:878ead1, Feb  7 2023, 16:38:35) [MSC v.1934 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "torch": "2.6.0+cu126",
+  "transformers": "5.8.0",
+  "numpy": "2.3.5",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cuda": "12.6",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "model_card": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+  "model_files": [
+    {
+      "file": "1_Pooling\\config.json",
+      "sha256": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+      "bytes": 190
+    },
+    {
+      "file": "config.json",
+      "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "bytes": 612
+    },
+    {
+      "file": "model.safetensors",
+      "sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+      "bytes": 90868376
+    },
+    {
+      "file": "modules.json",
+      "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "bytes": 349
+    },
+    {
+      "file": "README.md",
+      "sha256": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+      "bytes": 10502
+    },
+    {
+      "file": "sentence_bert_config.json",
+      "sha256": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+      "bytes": 53
+    },
+    {
+      "file": "special_tokens_map.json",
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "bytes": 112
+    },
+    {
+      "file": "tokenizer.json",
+      "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "bytes": 466247
+    },
+    {
+      "file": "tokenizer_config.json",
+      "sha256": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+      "bytes": 350
+    },
+    {
+      "file": "vocab.txt",
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "bytes": 231508
+    }
+  ],
+  "max_length": 256,
+  "batch_size": 128,
+  "pooling": "attention-mask-aware mean pooling followed by L2 normalization",
+  "encoder_dtype": "float32",
+  "similarity_dtype": "float32",
+  "tf32": false,
+  "deterministic_algorithms": true,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "fractions": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "script_sha256": "22fd0db805ea09a443b82e1ee860232edb46abddc33d0300999636e4dd362844",
+  "bank_script_sha256": "f608b9f7fda941443692df512b7c79271ca00c0b8afe260352e86c81175b924f",
+  "protocol": "fixed label set; nested stratified training banks; official in-scope test set; frozen encoder",
+  "tie_policy": "smallest original training row id among exactly equal float32 scores",
+  "scope": "neural retrieval diagnostic, not generative LLM or full HCL replication",
+  "pretraining_contamination": "pretrained encoder overlap with benchmark text was not audited"
+}

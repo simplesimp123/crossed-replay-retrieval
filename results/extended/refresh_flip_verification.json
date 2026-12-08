@@ -1,0 +1,143 @@
+{
+  "status": "passed",
+  "analysis_script_sha256": "a84fdadbb8baa10297614988ed2f12ac5fe62692b8bdcf32eb876d1b173b76e4",
+  "prediction_archives": 10,
+  "paired_refresh_comparisons": 20,
+  "source_accuracy_matches": true,
+  "gain_minus_loss_identities": true,
+  "reference_states": {
+    "initial": "00 -> 10",
+    "expanded": "01 -> 11"
+  },
+  "denominator": "All test queries; rates in percent and net effects in percentage points.",
+  "aggregation": "Mean and sample SD across the same five paired bank seeds, not independent datasets.",
+  "net_effects_match_previous_report": true,
+  "paired_interactions": [
+    {
+      "dataset": "clinc150",
+      "seed": 0,
+      "correction_shift_pp": 4.955555555555556,
+      "new_error_shift_pp": 4.977777777777778,
+      "interaction_pp": -0.022222222222222143,
+      "sign_reversal": false
+    },
+    {
+      "dataset": "clinc150",
+      "seed": 1,
+      "correction_shift_pp": 5.022222222222222,
+      "new_error_shift_pp": 5.31111111111111,
+      "interaction_pp": -0.28888888888888875,
+      "sign_reversal": false
+    },
+    {
+      "dataset": "clinc150",
+      "seed": 2,
+      "correction_shift_pp": 5.355555555555555,
+      "new_error_shift_pp": 4.711111111111111,
+      "interaction_pp": 0.6444444444444446,
+      "sign_reversal": false
+    },
+    {
+      "dataset": "clinc150",
+      "seed": 3,
+      "correction_shift_pp": 5.555555555555555,
+      "new_error_shift_pp": 5.244444444444444,
+      "interaction_pp": 0.3111111111111111,
+      "sign_reversal": false
+    },
+    {
+      "dataset": "clinc150",
+      "seed": 4,
+      "correction_shift_pp": 6.066666666666666,
+      "new_error_shift_pp": 5.4222222222222225,
+      "interaction_pp": 0.6444444444444445,
+      "sign_reversal": false
+    },
+    {
+      "dataset": "banking77",
+      "seed": 0,
+      "correction_shift_pp": 6.233766233766233,
+      "new_error_shift_pp": 4.058441558441558,
+      "interaction_pp": 2.175324675324675,
+      "sign_reversal": true
+    },
+    {
+      "dataset": "banking77",
+      "seed": 1,
+      "correction_shift_pp": 6.0064935064935066,
+      "new_error_shift_pp": 3.344155844155844,
+      "interaction_pp": 2.662337662337662,
+      "sign_reversal": true
+    },
+    {
+      "dataset": "banking77",
+      "seed": 2,
+      "correction_shift_pp": 6.428571428571429,
+      "new_error_shift_pp": 4.383116883116884,
+      "interaction_pp": 2.0454545454545454,
+      "sign_reversal": true
+    },
+    {
+      "dataset": "banking77",
+      "seed": 3,
+      "correction_shift_pp": 6.883116883116883,
+      "new_error_shift_pp": 3.961038961038961,
+      "interaction_pp": 2.9220779220779223,
+      "sign_reversal": true
+    },
+    {
+      "dataset": "banking77",
+      "seed": 4,
+      "correction_shift_pp": 6.2012987012987,
+      "new_error_shift_pp": 3.9285714285714284,
+      "interaction_pp": 2.2727272727272725,
+      "sign_reversal": true
+    }
+  ],
+  "additional_model_calls": 0,
+  "additional_vectorizer_fits": 0,
+  "additional_retrieval_searches": 0,
+  "sources": [
+    {
+      "file": "results/clinc150/seed0_stage4_predictions.npz",
+      "sha256": "489b79039ade259284ac138edc268bec20dd880661a4ef460aafd662bdc487ac"
+    },
+    {
+      "file": "results/clinc150/seed1_stage4_predictions.npz",
+      "sha256": "f887a49dc7bd61fb9fd8d2d66dfd0318c10d76aea024cb989fea0e4b57dbcb1b"
+    },
+    {
+      "file": "results/clinc150/seed2_stage4_predictions.npz",
+      "sha256": "690c9a5aa5603e20ffc0f676800f968207e8e152f8837e74088a45042b53f47d"
+    },
+    {
+      "file": "results/clinc150/seed3_stage4_predictions.npz",
+      "sha256": "56e2ad06b79d900066007d061324801596122b728a57e3987284aee8b4eba69a"
+    },
+    {
+      "file": "results/clinc150/seed4_stage4_predictions.npz",
+      "sha256": "9c1016d7efd7b89521037214014ef83c68c61becc931d5735fd07ee6ea3a7ccb"
+    },
+    {
+      "file": "results/banking77/seed0_stage4_predictions.npz",
+      "sha256": "771e39b9020aaad0d33f17900fe29b32b1623bffd721f41c9ee2d1bdb1c1ab54"
+    },
+    {
+      "file": "results/banking77/seed1_stage4_predictions.npz",
+      "sha256": "91950121c5a8a15abcfd862a9abe365d3a408ee8b3fa8eb7b3e177056a4c766e"
+    },
+    {
+      "file": "results/banking77/seed2_stage4_predictions.npz",
+      "sha256": "a019292a22007cae03e1754616fbeabad8fb90aa118c76151d97594a40fbad81"
+    },
+    {
+      "file": "results/banking77/seed3_stage4_predictions.npz",
+      "sha256": "ae1d73c472cc2a26cc6b2f5e66f3f7d2228b39dac3aef1c646fe09f1896c6d85"
+    },
+    {
+      "file": "results/banking77/seed4_stage4_predictions.npz",
+      "sha256": "55d38dd519b674b1aca265dbf2dc3989ce6cab8ab97087512568438fc78cb0ec"
+    }
+  ],
+  "limitation": "A query-level accounting of the contrast, not separate attribution to vocabulary or IDF."
+}

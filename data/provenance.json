@@ -1,0 +1,24 @@
+{
+  "clinc150": [
+    {
+      "file": "data\\clinc150\\data_full.json",
+      "source_url": "https://raw.githubusercontent.com/clinc/oos-eval/master/data/data_full.json",
+      "sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+      "bytes": 2495390
+    }
+  ],
+  "banking77": [
+    {
+      "file": "data\\banking77\\train.csv",
+      "source_url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/master/banking_data/train.csv",
+      "sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+      "bytes": 839073
+    },
+    {
+      "file": "data\\banking77\\test.csv",
+      "source_url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/master/banking_data/test.csv",
+      "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+      "bytes": 239961
+    }
+  ]
+}

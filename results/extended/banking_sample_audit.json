@@ -1,0 +1,397 @@
+{
+  "status": "passed",
+  "dataset": "banking77",
+  "analysis_script_sha256": "a84fdadbb8baa10297614988ed2f12ac5fe62692b8bdcf32eb876d1b173b76e4",
+  "selection_seed": 0,
+  "selected_cases": 3,
+  "sampled_query_records": 14,
+  "crossed_reversal_frequency_by_seed": [
+    {
+      "seed": 0,
+      "test_queries": 3080,
+      "old_loss_full_gain": 5,
+      "old_gain_full_loss": 5
+    },
+    {
+      "seed": 1,
+      "test_queries": 3080,
+      "old_loss_full_gain": 3,
+      "old_gain_full_loss": 1
+    },
+    {
+      "seed": 2,
+      "test_queries": 3080,
+      "old_loss_full_gain": 2,
+      "old_gain_full_loss": 3
+    },
+    {
+      "seed": 3,
+      "test_queries": 3080,
+      "old_loss_full_gain": 7,
+      "old_gain_full_loss": 7
+    },
+    {
+      "seed": 4,
+      "test_queries": 3080,
+      "old_loss_full_gain": 2,
+      "old_gain_full_loss": 6
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "banking77_crossed_refresh_test814",
+      "kind": "crossed_refresh_reversal",
+      "test_index": 814,
+      "query": "When would my card be charged an extra fee for a transaction?",
+      "gold": "card_payment_fee_charged",
+      "selection": "seed 0; lowest test-row index with correctness 1001 in order 00,01,10,11",
+      "records": [
+        {
+          "case_id": "banking77_crossed_refresh_test814",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 814,
+          "query": "When would my card be charged an extra fee for a transaction?",
+          "gold": "card_payment_fee_charged",
+          "state": "00",
+          "stage": 4,
+          "bank_size": 1038,
+          "prediction": "card_payment_fee_charged",
+          "correct": true,
+          "neighbor_index": 2527,
+          "neighbor_text": "Why was I charged an extra fee when paying with card?",
+          "cosine": 0.43942058086395264,
+          "exact_top_tie_count": 1,
+          "neighbor_initially_available": true
+        },
+        {
+          "case_id": "banking77_crossed_refresh_test814",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 814,
+          "query": "When would my card be charged an extra fee for a transaction?",
+          "gold": "card_payment_fee_charged",
+          "state": "10",
+          "stage": 4,
+          "bank_size": 1038,
+          "prediction": "cash_withdrawal_charge",
+          "correct": false,
+          "neighbor_index": 9459,
+          "neighbor_text": "Why was I charged an extra fee from the ATM?",
+          "cosine": 0.3753604590892792,
+          "exact_top_tie_count": 1,
+          "neighbor_initially_available": true
+        },
+        {
+          "case_id": "banking77_crossed_refresh_test814",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 814,
+          "query": "When would my card be charged an extra fee for a transaction?",
+          "gold": "card_payment_fee_charged",
+          "state": "01",
+          "stage": 4,
+          "bank_size": 10003,
+          "prediction": "transfer_fee_charged",
+          "correct": false,
+          "neighbor_index": 7240,
+          "neighbor_text": "Why would I be charged an extra fee while doing a transfer?",
+          "cosine": 0.5483154654502869,
+          "exact_top_tie_count": 1,
+          "neighbor_initially_available": false
+        },
+        {
+          "case_id": "banking77_crossed_refresh_test814",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 814,
+          "query": "When would my card be charged an extra fee for a transaction?",
+          "gold": "card_payment_fee_charged",
+          "state": "11",
+          "stage": 4,
+          "bank_size": 10003,
+          "prediction": "card_payment_fee_charged",
+          "correct": true,
+          "neighbor_index": 2662,
+          "neighbor_text": "Why am I charged an extra fee on my card?",
+          "cosine": 0.430915892124176,
+          "exact_top_tie_count": 1,
+          "neighbor_initially_available": false
+        }
+      ]
+    },
+    {
+      "case_id": "banking77_lexical01_final_regression_test8",
+      "kind": "final_regression",
+      "test_index": 8,
+      "query": "still waiting on that card",
+      "gold": "card_arrival",
+      "correctness_pattern": "11100",
+      "selection": "seed 0; lowest original test-row index satisfying the archived event rule",
+      "records": [
+        {
+          "case_id": "banking77_lexical01_final_regression_test8",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 8,
+          "query": "still waiting on that card",
+          "gold": "card_arrival",
+          "state": "lexical01",
+          "stage": 0,
+          "bank_size": 1038,
+          "prediction": "card_arrival",
+          "correct": true,
+          "neighbor_index": 0,
+          "neighbor_text": "I am still waiting on my card?",
+          "cosine": 0.6542544364929199,
+          "exact_top_tie_count": 1
+        },
+        {
+          "case_id": "banking77_lexical01_final_regression_test8",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 8,
+          "query": "still waiting on that card",
+          "gold": "card_arrival",
+          "state": "lexical01",
+          "stage": 1,
+          "bank_size": 2535,
+          "prediction": "card_arrival",
+          "correct": true,
+          "neighbor_index": 0,
+          "neighbor_text": "I am still waiting on my card?",
+          "cosine": 0.6542544364929199,
+          "exact_top_tie_count": 1
+        },
+        {
+          "case_id": "banking77_lexical01_final_regression_test8",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 8,
+          "query": "still waiting on that card",
+          "gold": "card_arrival",
+          "state": "lexical01",
+          "stage": 2,
+          "bank_size": 5025,
+          "prediction": "card_arrival",
+          "correct": true,
+          "neighbor_index": 0,
+          "neighbor_text": "I am still waiting on my card?",
+          "cosine": 0.6542544364929199,
+          "exact_top_tie_count": 1
+        },
+        {
+          "case_id": "banking77_lexical01_final_regression_test8",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 8,
+          "query": "still waiting on that card",
+          "gold": "card_arrival",
+          "state": "lexical01",
+          "stage": 3,
+          "bank_size": 7532,
+          "prediction": "pending_card_payment",
+          "correct": false,
+          "neighbor_index": 5154,
+          "neighbor_text": "I'm still waiting on a payment",
+          "cosine": 0.7805678844451904,
+          "exact_top_tie_count": 1
+        },
+        {
+          "case_id": "banking77_lexical01_final_regression_test8",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 8,
+          "query": "still waiting on that card",
+          "gold": "card_arrival",
+          "state": "lexical01",
+          "stage": 4,
+          "bank_size": 10003,
+          "prediction": "pending_card_payment",
+          "correct": false,
+          "neighbor_index": 5154,
+          "neighbor_text": "I'm still waiting on a payment",
+          "cosine": 0.7805678844451904,
+          "exact_top_tie_count": 1
+        }
+      ]
+    },
+    {
+      "case_id": "banking77_neural_recovered_test9",
+      "kind": "recovered",
+      "test_index": 9,
+      "query": "Is it normal to have to wait over a week for my new card?",
+      "gold": "card_arrival",
+      "correctness_pattern": "10011",
+      "selection": "seed 0; lowest original test-row index satisfying the archived event rule",
+      "records": [
+        {
+          "case_id": "banking77_neural_recovered_test9",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 9,
+          "query": "Is it normal to have to wait over a week for my new card?",
+          "gold": "card_arrival",
+          "state": "neural",
+          "stage": 0,
+          "bank_size": 1038,
+          "prediction": "card_arrival",
+          "correct": true,
+          "neighbor_index": 147,
+          "neighbor_text": "How much longer is it going to take to get my new card?",
+          "cosine": 0.7373048663139343,
+          "exact_top_tie_count": 1
+        },
+        {
+          "case_id": "banking77_neural_recovered_test9",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 9,
+          "query": "Is it normal to have to wait over a week for my new card?",
+          "gold": "card_arrival",
+          "state": "neural",
+          "stage": 1,
+          "bank_size": 2535,
+          "prediction": "card_delivery_estimate",
+          "correct": false,
+          "neighbor_index": 1036,
+          "neighbor_text": "How long will I have to wait for my new card?",
+          "cosine": 0.8006231188774109,
+          "exact_top_tie_count": 1
+        },
+        {
+          "case_id": "banking77_neural_recovered_test9",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 9,
+          "query": "Is it normal to have to wait over a week for my new card?",
+          "gold": "card_arrival",
+          "state": "neural",
+          "stage": 2,
+          "bank_size": 5025,
+          "prediction": "card_delivery_estimate",
+          "correct": false,
+          "neighbor_index": 1036,
+          "neighbor_text": "How long will I have to wait for my new card?",
+          "cosine": 0.8006231188774109,
+          "exact_top_tie_count": 1
+        },
+        {
+          "case_id": "banking77_neural_recovered_test9",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 9,
+          "query": "Is it normal to have to wait over a week for my new card?",
+          "gold": "card_arrival",
+          "state": "neural",
+          "stage": 3,
+          "bank_size": 7532,
+          "prediction": "card_arrival",
+          "correct": true,
+          "neighbor_index": 66,
+          "neighbor_text": "Will I have to wait much longer for my new card to arrive?",
+          "cosine": 0.8282265663146973,
+          "exact_top_tie_count": 1
+        },
+        {
+          "case_id": "banking77_neural_recovered_test9",
+          "dataset": "banking77",
+          "seed": 0,
+          "test_index": 9,
+          "query": "Is it normal to have to wait over a week for my new card?",
+          "gold": "card_arrival",
+          "state": "neural",
+          "stage": 4,
+          "bank_size": 10003,
+          "prediction": "card_arrival",
+          "correct": true,
+          "neighbor_index": 66,
+          "neighbor_text": "Will I have to wait much longer for my new card to arrive?",
+          "cosine": 0.8282265663146973,
+          "exact_top_tie_count": 1
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "file": "results/banking77/seed0_stage4_predictions.npz",
+      "sha256": "771e39b9020aaad0d33f17900fe29b32b1623bffd721f41c9ee2d1bdb1c1ab54"
+    },
+    {
+      "file": "results/banking77/seed0_stage0_predictions.npz",
+      "sha256": "0e720f7afa7987beca6f5d66c62cff2b54b2296cc3f6dcf78ef0817979d12335"
+    },
+    {
+      "file": "results/banking77/seed1_stage4_predictions.npz",
+      "sha256": "91950121c5a8a15abcfd862a9abe365d3a408ee8b3fa8eb7b3e177056a4c766e"
+    },
+    {
+      "file": "results/banking77/seed2_stage4_predictions.npz",
+      "sha256": "a019292a22007cae03e1754616fbeabad8fb90aa118c76151d97594a40fbad81"
+    },
+    {
+      "file": "results/banking77/seed3_stage4_predictions.npz",
+      "sha256": "ae1d73c472cc2a26cc6b2f5e66f3f7d2228b39dac3aef1c646fe09f1896c6d85"
+    },
+    {
+      "file": "results/banking77/seed4_stage4_predictions.npz",
+      "sha256": "55d38dd519b674b1aca265dbf2dc3989ce6cab8ab97087512568438fc78cb0ec"
+    },
+    {
+      "file": "results/banking77/seed0_stage1_predictions.npz",
+      "sha256": "2f34a6d4c9aaec16bef3bf04f753d647ba99ebed822175e5aab5854f289fb295"
+    },
+    {
+      "file": "results/banking77/seed0_stage2_predictions.npz",
+      "sha256": "97caeb27555ba6bd96bfa6b18c8f12ff15d1a683e8622d6481ff663e05cd71cb"
+    },
+    {
+      "file": "results/banking77/seed0_stage3_predictions.npz",
+      "sha256": "a85b1682d9a411b965bd4e041f1622f5453b62e1d4527dbc2df4bdcb3478ec78"
+    },
+    {
+      "file": "results/neural/banking77/seed0_stage0_predictions.npz",
+      "sha256": "3411c89748a97eecbec318b757c074844d430a4672cbf6bcd31293efb3d7ccca"
+    },
+    {
+      "file": "results/neural/banking77/seed0_stage1_predictions.npz",
+      "sha256": "283eb6551fa0b4575e3926b11e029db42044f519f0c9fd55ce7bacae36beeeb4"
+    },
+    {
+      "file": "results/neural/banking77/seed0_stage2_predictions.npz",
+      "sha256": "7affdbc5808497af058e944720705637911996d1d5c8f9f92eaeaaefbb2421b9"
+    },
+    {
+      "file": "results/neural/banking77/seed0_stage3_predictions.npz",
+      "sha256": "dec10215e38e604f6f259da209dfe34671037cb73c8f6b8f58570c908dc3c8e7"
+    },
+    {
+      "file": "results/neural/banking77/seed0_stage4_predictions.npz",
+      "sha256": "dd2a1b11b885fb9dcb2084fc16fe874b7490795982f3b4bca9b2cd77328ca240"
+    }
+  ],
+  "data_sources": [
+    {
+      "file": "data/banking77/train.csv",
+      "sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b"
+    },
+    {
+      "file": "data/banking77/test.csv",
+      "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d"
+    }
+  ],
+  "official_query_and_neighbor_labels_checked": true,
+  "bank_membership_checked": true,
+  "fixed_score_monotonicity_checked": true,
+  "changed_fixed_score_winners_are_new_records": true,
+  "additional_model_calls": 0,
+  "additional_vectorizer_fits": 0,
+  "additional_retrieval_searches": 0,
+  "limitations": [
+    "Cases are event-selected illustrations, not representative samples.",
+    "The same test queries recur across seeds; summed seed/query counts are not unique queries.",
+    "Cosines from different refitted scorers are not calibrated against one another.",
+    "The crossed retrieval example is not evidence for the separate generative harness method."
+  ]
+}

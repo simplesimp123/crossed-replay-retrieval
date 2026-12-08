@@ -1,0 +1,177 @@
+[
+  {
+    "seed": 0,
+    "stage": 0,
+    "fraction": 0.1,
+    "bank_size": 1500,
+    "bank_sha256": "3702db1c154d75cfbfdc54ca7cec22060f45868ed2b123bf43f928183dd12466"
+  },
+  {
+    "seed": 0,
+    "stage": 1,
+    "fraction": 0.25,
+    "bank_size": 3750,
+    "bank_sha256": "e875b0d2eef5c7639568012a137dd972a1a0f079fd090a331c4dc5f5485893b1"
+  },
+  {
+    "seed": 0,
+    "stage": 2,
+    "fraction": 0.5,
+    "bank_size": 7500,
+    "bank_sha256": "7730f7ac95bb5e5a55d1c1cf196b570a5a753f5fb5498c5461a427f2f2f8b2a0"
+  },
+  {
+    "seed": 0,
+    "stage": 3,
+    "fraction": 0.75,
+    "bank_size": 11250,
+    "bank_sha256": "14e5ec1aa7ca74067e2c445f59c06c871960229e1cc2cfc9783eb528aceb51bf"
+  },
+  {
+    "seed": 0,
+    "stage": 4,
+    "fraction": 1.0,
+    "bank_size": 15000,
+    "bank_sha256": "ae23b722b2ed64ae24d9b12e295469a8baa0689e15836ae68caeadf8805ce724"
+  },
+  {
+    "seed": 1,
+    "stage": 0,
+    "fraction": 0.1,
+    "bank_size": 1500,
+    "bank_sha256": "ffbe34f3baf01daa754c32687b922fb6adc887728c5e1f441bbc33c63229ab64"
+  },
+  {
+    "seed": 1,
+    "stage": 1,
+    "fraction": 0.25,
+    "bank_size": 3750,
+    "bank_sha256": "4fbac89b7c8ece94dffd4b1533c113363223fd80c8f333d4b07e320322ad54b7"
+  },
+  {
+    "seed": 1,
+    "stage": 2,
+    "fraction": 0.5,
+    "bank_size": 7500,
+    "bank_sha256": "f5e5223c6685c1dffe048c3929dfd8cabb55d67b0fec8bb80dec6f906edfb437"
+  },
+  {
+    "seed": 1,
+    "stage": 3,
+    "fraction": 0.75,
+    "bank_size": 11250,
+    "bank_sha256": "4c8295d6e9e4adfdb33ff6a4c58fa3c7ac62c43eb7f031de1a263de841e7e6d0"
+  },
+  {
+    "seed": 1,
+    "stage": 4,
+    "fraction": 1.0,
+    "bank_size": 15000,
+    "bank_sha256": "ae23b722b2ed64ae24d9b12e295469a8baa0689e15836ae68caeadf8805ce724"
+  },
+  {
+    "seed": 2,
+    "stage": 0,
+    "fraction": 0.1,
+    "bank_size": 1500,
+    "bank_sha256": "4b5d3fe237790870f793ae2d232416aa0aabd0bc6dcdb519b7a536034f347316"
+  },
+  {
+    "seed": 2,
+    "stage": 1,
+    "fraction": 0.25,
+    "bank_size": 3750,
+    "bank_sha256": "0cebc26155e3b924d234c4cde45ba8c137201358c9435c4dfd46d14645346cbe"
+  },
+  {
+    "seed": 2,
+    "stage": 2,
+    "fraction": 0.5,
+    "bank_size": 7500,
+    "bank_sha256": "3cb6113fc6f924ec58bb4307502dc2e55df0f09f3782813ab5bc1cc4d7c6c896"
+  },
+  {
+    "seed": 2,
+    "stage": 3,
+    "fraction": 0.75,
+    "bank_size": 11250,
+    "bank_sha256": "72985266234765c709b58e2247825320fb7e55c95b3020f88a2725b65ac19cf6"
+  },
+  {
+    "seed": 2,
+    "stage": 4,
+    "fraction": 1.0,
+    "bank_size": 15000,
+    "bank_sha256": "ae23b722b2ed64ae24d9b12e295469a8baa0689e15836ae68caeadf8805ce724"
+  },
+  {
+    "seed": 3,
+    "stage": 0,
+    "fraction": 0.1,
+    "bank_size": 1500,
+    "bank_sha256": "975e02b89454efa003a0538cb0e012251f5d3800e8cd3e9cdaccfc92e4889db7"
+  },
+  {
+    "seed": 3,
+    "stage": 1,
+    "fraction": 0.25,
+    "bank_size": 3750,
+    "bank_sha256": "8a8afc63d7fe80558fef259824d65b5d0d74dda1db9182791c29cc3ad7f8e096"
+  },
+  {
+    "seed": 3,
+    "stage": 2,
+    "fraction": 0.5,
+    "bank_size": 7500,
+    "bank_sha256": "64c114a8ae061e865c7e56383f401e17c01780210bc6e707581c9aee7d5744dd"
+  },
+  {
+    "seed": 3,
+    "stage": 3,
+    "fraction": 0.75,
+    "bank_size": 11250,
+    "bank_sha256": "47afd711330733f1819fab0d71f66735b536b00b3ae85a81b949d4545c18292c"
+  },
+  {
+    "seed": 3,
+    "stage": 4,
+    "fraction": 1.0,
+    "bank_size": 15000,
+    "bank_sha256": "ae23b722b2ed64ae24d9b12e295469a8baa0689e15836ae68caeadf8805ce724"
+  },
+  {
+    "seed": 4,
+    "stage": 0,
+    "fraction": 0.1,
+    "bank_size": 1500,
+    "bank_sha256": "f50ac2431993103464ccef38b2f30233ce73556b09ace4b174c37b3f5fa148f8"
+  },
+  {
+    "seed": 4,
+    "stage": 1,
+    "fraction": 0.25,
+    "bank_size": 3750,
+    "bank_sha256": "37a1313a6cc28417b0a5e1fa63722985fb47e2f0aaa3275137de27b0bec62819"
+  },
+  {
+    "seed": 4,
+    "stage": 2,
+    "fraction": 0.5,
+    "bank_size": 7500,
+    "bank_sha256": "3e0d84428f900029b5cb8a57260347c0bc53e5b95f1895810cf80b97acb4e7b7"
+  },
+  {
+    "seed": 4,
+    "stage": 3,
+    "fraction": 0.75,
+    "bank_size": 11250,
+    "bank_sha256": "00f99b97973ece4afacd5c93344bdee48a142a3b7a21b1a8cacd17493640722b"
+  },
+  {
+    "seed": 4,
+    "stage": 4,
+    "fraction": 1.0,
+    "bank_size": 15000,
+    "bank_sha256": "ae23b722b2ed64ae24d9b12e295469a8baa0689e15836ae68caeadf8805ce724"
+  }
+]

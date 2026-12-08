@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+models/
+data/banking77/
+data/clinc150/
+results/neural/*/train_embeddings.npy
+results/neural/*/test_embeddings.npy
